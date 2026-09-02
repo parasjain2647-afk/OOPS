@@ -25,6 +25,6 @@ int main(){
     cout<<"Enter Balance and Account Number of B:\n";
     cin>>n>>m;
     BankAccount b(n,m);
-    compareBalance(a,b);
+    cout<<compareBalance(a,b);
     return 0;
 }
