@@ -17,9 +17,15 @@ Product higherPrice(Product a, Product b){
 }
 
 int main(){
-    Product p1("Pen",10);
-    Product p2("Pencil", 15);
+    string n1, n2;
+    int m1, m2;
+    cout<<"Enter name and price of Product 1\n";
+    cin>>n1>>m1;
+    cout<<"Enter name and price of Product 2\n";
+    cin>>n2>>m2;
+    Product p1(n1,m1);
+    Product p2(n2, m2);
     Product d=higherPrice(p1,p2);
-    cout<<"Name:"<<d.name<<"\nPrice:"<<d.price<<endl;
+    cout<<"Product with higher price:\nName:"<<d.name<<"\nPrice:"<<d.price<<endl;
     return 0;
 }
